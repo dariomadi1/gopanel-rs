@@ -1,0 +1,24 @@
+{
+  "scripts": [
+    {
+      "public_id": "local-0001",
+      "title": "Install UFW firewall",
+      "content": "#!/bin/bash\nset -e\napt-get update\napt-get install -y ufw\nufw --force enable\n",
+      "requires_root": true,
+      "thumbs_ups": 0,
+      "thumbs_downs": 0,
+      "filename": "install_ufw.sh",
+      "review_status": "approved"
+    },
+    {
+      "public_id": "local-0002",
+      "title": "Install htop",
+      "content": "#!/bin/bash\nset -e\napt-get update\napt-get install -y htop\n",
+      "requires_root": true,
+      "thumbs_ups": 0,
+      "thumbs_downs": 0,
+      "filename": "install_htop.sh",
+      "review_status": "approved"
+    }
+  ]
+}
